@@ -1,0 +1,7 @@
+mail,channels
+user1@example.com,General
+user2@example.com,"'General','PrivateChannel1'"
+user3@example.com,
+user4@example.com,General
+user4@example.com,PrivateChannel2
+user4@example.com,PrivateChannel3
